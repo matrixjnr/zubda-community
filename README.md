@@ -23,7 +23,7 @@ This repository contains public documentation and examples. Zubda ERP source cod
 
 Search existing discussions first. Include the endpoint, HTTP status, Zubda app version if relevant, expected result and a minimal example with synthetic data. Redact keys, authorization headers, cookies, customer details, private order identifiers and payment information. A reproducible example helps other developers answer.
 
-Use **Q&A** for implementation help, **Ideas** for proposals, and **Show and tell** for reusable integrations. Discussion is community support; it is not a guaranteed response-time or product-roadmap commitment. For account-specific help, use [Zubda contact](https://www.zubda.co/contact/).
+Use **Q&A** for implementation help, **Ideas** for proposals, and **Show and tell** for reusable integrations. Discussion is community support; it is not a guaranteed response-time or product-roadmap commitment. For account-specific help, use [Zubda contact](https://zubda.co/contact/).
 
 ## Security and participation
 
